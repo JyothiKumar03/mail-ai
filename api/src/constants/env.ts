@@ -10,6 +10,7 @@ type TEnv = {
   GOOGLE_OAUTH_CLIENT_SECRET: string;
   GOOGLE_NOTIFICATION_TOPIC_NAME: string;
   GOOGLE_REDIRECT_URI: string;
+  COPILOT_AGENT_NAME: string;
 };
 
 export const env: TEnv = {
@@ -21,4 +22,5 @@ export const env: TEnv = {
   GOOGLE_NOTIFICATION_TOPIC_NAME:
     process.env.GOOGLE_NOTIFICATION_TOPIC_NAME || "NA",
   GOOGLE_REDIRECT_URI: process.env.GOOGLE_REDIRECT_URI || "NA",
+  COPILOT_AGENT_NAME: process.env.COPILOT_AGENT_NAME || "mail-ai",
 };
